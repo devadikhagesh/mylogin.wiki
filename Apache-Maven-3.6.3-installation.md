@@ -1,4 +1,6 @@
-Welcome to the mylogin wiki!
+https://www.vultr.com/docs/how-to-install-apache-maven-on-ubuntu-16-04
+
+
 How to Install Apache Maven on Ubuntu 16.04
 Last Updated: Fri, Mar 10, 2017 
 Java
