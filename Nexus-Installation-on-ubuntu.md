@@ -14,6 +14,9 @@ sudo apt-get update
 
 Step 2: Install Dependencies
 
+if incase asked for the ubuntu password 
+step1 : sudo passwd ec2-user
+
 Nexus is running on JAVA So that's why you need to install first JAVA with given commands.
 
 ©
