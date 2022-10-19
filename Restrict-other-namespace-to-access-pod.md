@@ -1,0 +1,1 @@
+https://stackoverflow.com/questions/63304919/restrict-other-namespace-to-access-pod
