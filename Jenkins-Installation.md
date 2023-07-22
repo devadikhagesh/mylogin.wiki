@@ -1,0 +1,1 @@
+https://pkg.origin.jenkins.io/debian-stable/
